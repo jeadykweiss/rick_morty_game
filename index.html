@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Whack A Mole!</title>
+    <meta charset="utf-8" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Amatic+SC:400,700"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="img">
+      <img
+        src="Rick_and_Morty_logo.png"
+        width="300px"
+        alt="Rick and Morty logo"
+      /><br />
+      <span class="score">0</span>
+    </div>
+    <div class="play-img">
+      <a>
+        <img src="rick_pics/morty.png" id="morty-play" alt="Morty character" />
+      </a>
+      <br />
+      <a onclick="startGame1()" id="demo1"></a>
+      <a onclick="startGame2()" id="demo2"></a>
+      <a onclick="startGame3()" id="demo3"></a>
+    </div>
+
+    <div class="game">
+      <div class="cloud cloud1">
+        <div class="head"></div>
+      </div>
+      <div class="cloud cloud2">
+        <div class="head"></div>
+      </div>
+      <div class="cloud cloud3">
+        <div class="head"></div>
+      </div>
+      <div class="cloud cloud4">
+        <div class="head"></div>
+      </div>
+      <div class="cloud cloud5">
+        <div class="head"></div>
+      </div>
+      <div class="cloud cloud6">
+        <div class="head"></div>
+      </div>
+    </div>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="index.js"></script>
+  </body>
+</html>
